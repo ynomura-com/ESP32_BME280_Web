@@ -12,6 +12,7 @@ MH-ET LIVE(ESP32 MiniKit)に BME280 / BMP280 を接続し、**温度・湿度・
 - I2C アドレス(0x76 / 0x77)を自動検出
 - NTP で時刻同期、`esp32-env.local` でのアクセスに対応(mDNS)
 - JSON API(`/api`、`/history`)
+- 履歴のダウンロード（`/history.csv`)
 
 ## 必要なもの
 
