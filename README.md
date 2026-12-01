@@ -2,6 +2,9 @@
 
 MH-ET LIVE(ESP32 MiniKit)に BME280 / BMP280 を接続し、**温度・湿度・気圧**を同じネットワーク内の他のPC・スマホのブラウザーから確認できる環境モニターです。直近の推移グラフと CSV 出力にも対応しています。
 
+<img width="600" height="506" alt="ESP32_BME280Amb" src="https://github.com/user-attachments/assets/3d59f50b-e71a-46f9-bdcf-1a7d336e79ef" />
+
+
 ## 特長
 
 - 温度・湿度・気圧をリアルタイム表示(2秒ごとに自動更新)
